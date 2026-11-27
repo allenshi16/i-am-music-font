@@ -30,3 +30,24 @@ npm start
 ```
 
 The project is an independent recreation tool. It is not affiliated with Playboi Carti, AWGE, or Interscope Records. Verify the license of any font or asset used in commercial work.
+
+## Generator maintenance
+
+Preview, preset thumbnails, SVG download and PNG rasterization share the artwork
+renderer in `src/lib/generator.ts`. The artboard is 1200×800 with an opaque palette
+background. Preview labels are UI overlays and are not included in downloads.
+SVG text stays editable and depends on the viewer's system fonts; fonts are not
+embedded or converted to paths, so appearance may vary between devices.
+
+Share links accept `text`, `mode` (`dark`, `paper`, `acid`), `size` (54–120),
+`tracking` (-2–8, step 0.5), and `stretch` (0.9–1.35, step 0.01).
+Text-only links remain supported. Invalid numbers use defaults; finite numbers
+are clamped and snapped to the controls' steps. Shared text is part of the URL.
+
+Checks (Node.js 22.6+ for the TypeScript test runner):
+
+```bash
+node --experimental-strip-types --test scripts/generator.test.mjs
+npm run lint
+npm run build
+```
