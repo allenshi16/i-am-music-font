@@ -1,8 +1,9 @@
 # I AM MUSIC Font
 
-> Web-based font generator that turns your text into the bold "I AM MUSIC" album-cover typography style. Type any text, preview it instantly, and copy or download the result. Free, no sign-up.
+> Unofficial web-based layered typography generator inspired by the "I AM MUSIC" album-cover text treatment. Type up to 32 characters, tune palette, scale, tracking and stretch, and export 1200×800 PNG or editable SVG locally in your browser. Free, no sign-up.
 
 ## Main pages
-- [Home](https://iammusicfont.app/): Live text-to-font generator
-- [What is this font style](https://iammusicfont.app/i-am-music-font): Guide to the aesthetic and how to use it
-- [Generator guide](https://iammusicfont.app/i-am-music-font-generator): Step-by-step usage tips
+- [Home](https://iammusicfont.app/): I Am Music Font overview and instant online layered text generator
+- [Font specs, licensing & download guide](https://iammusicfont.app/i-am-music-font): Visual layer breakdown, system font stack, unofficial licensing boundaries, and why there is no official TTF/OTF download
+- [Custom cover text presets & export studio](https://iammusicfont.app/i-am-music-font-generator): Preset gallery, parameter recipes, shareable URL settings, and real SVG vs PNG export comparison
+- [Album cover text guide](https://iammusicfont.app/album-cover-text-style): Copy-paste vs rendered graphic guide for bios, covers, and thumbnails

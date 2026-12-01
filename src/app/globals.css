@@ -282,6 +282,31 @@ input[type=range] { accent-color: var(--black); margin-top: 18px; width: 100%; }
 .cross-link-card:hover .cross-link-vibe { color: #aaa69e; }
 
 /* =============================================
+   Spec tables & export recipe cards
+   ============================================= */
+.spec-table-wrap { overflow-x: auto; margin: 24px 0 32px; }
+.spec-table { width: 100%; border-collapse: collapse; font-size: 12px; line-height: 1.65; }
+.spec-table th, .spec-table td { border-top: 1px solid #aaa092; padding: 14px 16px 14px 0; text-align: left; vertical-align: top; }
+.spec-table th { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #777168; border-top: 1px solid var(--black); }
+.spec-table td { color: #575149; }
+.spec-table td strong { color: var(--black); }
+.gen-article .spec-table th, .gen-article .spec-table td { border-color: var(--line); }
+.gen-article .spec-table th { color: var(--acid); }
+.gen-article .spec-table td { color: #aaa69e; }
+.gen-article .spec-table td strong { color: #f0ece4; }
+
+.recipe-grid { display: grid; gap: 24px; grid-template-columns: repeat(3, 1fr); margin-top: 28px; }
+.recipe-card { border: 1px solid var(--line); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.recipe-preview { aspect-ratio: 1.5; overflow: hidden; }
+.recipe-preview img { display: block; width: 100%; height: auto; }
+.recipe-title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; color: #f0ece4; margin: 0; }
+.recipe-meta { font-size: 11px; color: #aaa69e; line-height: 1.6; margin: 0; }
+.recipe-link { align-self: flex-start; border-bottom: 1px solid var(--acid); color: var(--acid); font-size: 10px; letter-spacing: .1em; padding-bottom: 4px; text-transform: uppercase; }
+.inline-link { border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+.inline-link:hover { color: var(--red); }
+.gen-article .inline-link:hover { color: var(--acid); }
+
+/* =============================================
    Responsive — additions
    ============================================= */
 @media (max-width: 800px) {
@@ -296,6 +321,7 @@ input[type=range] { accent-color: var(--black); margin-top: 18px; width: 100%; }
   .format-grid { display: block; }
   .format-grid > div { margin-bottom: 35px; }
   .showcase-grid { grid-template-columns: repeat(2, 1fr); }
+  .recipe-grid { grid-template-columns: 1fr; }
   .gen-hero { padding: 60px 22px 40px; }
   .gen-tool-section { padding: 50px 22px; }
   .showcase-section { padding: 50px 22px 70px; }

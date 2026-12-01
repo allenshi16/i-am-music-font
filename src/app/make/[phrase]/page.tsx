@@ -154,8 +154,9 @@ export default async function PhrasePage({ params }: { params: Promise<{ phrase:
         <Faq entry={entry} />
       </article>
       <footer className="content-footer">
-        <Link href="/">← Back home</Link>
-        <Link href="/i-am-music-font-generator">Full generator →</Link>
+        <Link href="/">← I Am Music Font home</Link>
+        <Link href="/i-am-music-font">Font specs &amp; licensing</Link>
+        <Link href="/i-am-music-font-generator">Presets &amp; export studio →</Link>
         <Link href="/privacy">Privacy</Link>
       </footer>
       <div className="ad-slot" aria-hidden="true"></div>
